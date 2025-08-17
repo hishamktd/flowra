@@ -127,6 +127,10 @@ project-root/
 
 * `README.md` → Overview, Installation, Usage.
 * `docs/usage.md` → Detailed function usage examples.
+    (for every function have seperete docs)
+    docs/usage-|
+                |-> git-helpers.md
+                |-> system-helpers.md
 * `docs/changelog.md` → Release notes.
 
 ---

@@ -1,0 +1,70 @@
+# PowerShell Module .gitignore
+
+# Build artifacts
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# Test results
+TestResults.xml
+TestResults/
+coverage.xml
+*.coverage
+
+# PowerShell specific
+*.ps1xml
+profile.ps1
+
+# IDE and editor files
+.vscode/
+.vs/
+*.swp
+*.swo
+*~
+.idea/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Package files
+*.nupkg
+*.zip
+
+# Local configuration files
+config.local.json
+settings.local.json
+
+# Node modules (if using any Node.js tools)
+node_modules/
+
+# Python cache (if using any Python tools)
+__pycache__/
+*.pyc
+*.pyo
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Documentation build artifacts
+docs/_build/
+docs/site/
+
+# Local development files
+.env
+.env.local
